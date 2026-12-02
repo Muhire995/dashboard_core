@@ -1,0 +1,15 @@
+# Staff data must never be committed: dashboards read it from an upload or a local file.
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
